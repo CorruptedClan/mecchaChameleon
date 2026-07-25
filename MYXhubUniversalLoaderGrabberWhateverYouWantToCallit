@@ -1,0 +1,1515 @@
+local DiscordLib = loadstring(game:HttpGet "https://raw.githubusercontent.com/bloodball/-back-ups-for-libs/main/discord")()
+local win = DiscordLib:Window("discord library")
+
+--servers
+local serv = win:Server("Scripts", "")
+local misc = win:Server("Misc", "")
+local set = win:Server("Settings", "")
+
+--games
+local key = serv:Channel("+1 Keybaord Escpae")
+local scp3008 = serv:Channel("3008")
+local nights = serv:Channel("99 Nights in The forest")
+local adopt = serv:Channel("Adopt Me")
+local arsenal = serv:Channel("Arsenal")
+local animal = serv:Channel("Animal Hospital")
+local trip = serv:Channel("A Dusty Trip")
+local fruits = serv:Channel("Blox Fruits")
+local strike = serv:Channel("BloxStrike")
+local bones = serv:Channel("Broken Bones IV")
+local bladeball = serv:Channel("Blade Ball")
+local brook = serv:Channel("BrookHaven RP")
+local doors = serv:Channel("Doors")
+local drive = serv:Channel("Driving Empire")
+local rails = serv:Channel("Dead Rails")
+local hood = serv:Channel("Da Hood")
+local lake = serv:Channel("Drain the Lake")
+local evade = serv:Channel("Evade")
+local escape = serv:Channel("Escape Tsunami for Brainrot")
+local facility = serv:Channel("Flee the Facility")
+local forsaken = serv:Channel("Forsaken")
+local funky = serv:Channel("Funky Friday")
+local fisch = serv:Channel("Fisch")
+local fishit = serv:Channel("Fish It!")
+local gag = serv:Channel("Grow a Garden")
+local gag2 = serv:Channel("Grow a Garden 2")
+local gakuran = serv:Channel("Gakuran")
+local xtreme = serv:Channel("Hide and Seek Xtreme")
+local haze = serv:Channel("Haze Seas")
+local king = serv:Channel("King Legacy")
+local knife = serv:Channel("Knife Duels")
+local karena = serv:Channel("Knife Arena")
+local mm2 = serv:Channel("Murder Mystery 2")
+local mmduels = serv:Channel("Murder Vs. Sheriff: Duel")
+local muscle = serv:Channel("Muscle Legends")
+local naturaldisaster = serv:Channel("Natural Disaster Survival")
+local notoriety = serv:Channel("Notoriety")
+local bikeobby = serv:Channel("Obby but You're on a Bike")
+local piggy = serv:Channel("Piggy")
+local petsim99 = serv:Channel("Pet Simulator 99")
+local phantom = serv:Channel("Phantom Forces")
+local plantsbrainrots = serv:Channel("Plants & Brainrots")
+local prisonlife = serv:Channel("Prison Life")
+local rivals = serv:Channel("Rivals")
+local rainbow = serv:Channel("Rainbow Friends")
+local stealbrainrot = serv:Channel("Steal a Brainrot")
+local shindo = serv:Channel("Shindo Life")
+local slapbattles = serv:Channel("Slap Battles")
+local survivekiller = serv:Channel("Survive The Killer")
+local toh = serv:Channel("Tower of Hell")
+local tsb = serv:Channel("The Strongest Battlegrounds")
+local ttd = serv:Channel("Toilet Tower Defence")
+local tds = serv:Channel("Tower Defence Simulator")
+local volley = serv:Channel("Volleyball Legends")
+local vehicle = serv:Channel("Vehicle Legends")
+local workatpizza = serv:Channel("Work at a Pizza Place")
+local bloxburg = serv:Channel("Welcome to Bloxburg")
+local yba = serv:Channel("Your Bizzare Adventure")
+
+--actual scripts
+--keybaord
+key:Button(
+    "KSM Hub",
+    function()
+        loadstring(game:HttpGet"https://ksmscript.lovable.app/p/1speedkeyboardescape2")()
+    end
+)
+
+key:Button(
+    "givedebt Hub",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/ccdushii/zzzzzzzzz/refs/heads/main/ssssssssss"))()
+    end
+)
+
+key:Button(
+    "Antilua Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.antilua.xyz/"))()
+    end
+)
+
+key:Button(
+    "ScriptVerse - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/5fe22394a39b8dcf3c4c752f76181b54032c391a2ad7eb4ac550188f8965dcf2/download"))()
+    end
+)
+
+
+--99
+nights:Button(
+    "KSM Hub",
+    function()
+        loadstring(game:HttpGet"https://ksmscript.lovable.app/p/99nightsintheforest99")()
+    end
+)
+
+nights:Button(
+    "Voidware",
+    function()
+        loadstring(game:HttpGet("https://files.vapevoidware.xyz/VapeVoidware/VW-Add/main/loader.lua", true))() 
+    end
+)
+
+nights:Button(
+    "Ronin Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://getronin.xyz/loader.lua"))()
+    end
+)
+
+nights:Button(
+    "Axon Hub - Key System",
+    function()
+        getgenv().Provider = "rscript"
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/97c3f6db55a2cf72141537a85458e5a7.lua"))()
+    end
+)
+
+--adopt me
+adopt:Button(
+    "Moon Hub - Key System",
+    function()
+        script_key = ""
+
+loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/e8820e49704f11ffabd15245ac28491d0a4bf7306b540a0f331cab8389ffc14f.lua"))()
+    end
+)
+
+adopt:Button(
+    "Aether Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/2529a5f9dfddd5523ca4e22f21cceffa.lua"))()
+    end
+)
+
+adopt:Button(
+    "Axon Hub - Key System",
+    function()
+        getgenv().Provider = "rscript"
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/97c3f6db55a2cf72141537a85458e5a7.lua"))()
+    end
+)
+
+--arsenal
+arsenal:Button(
+    "Snowy Hub - Key System",
+    function()
+        drop:Clear()
+    end
+)
+
+arsenal:Button(
+    "Hitbox, INF Ammo",
+    function()
+        drop:Clear()
+    end
+)
+
+arsenal:Button(
+    "Artifact Hub",
+    function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/jdUnLQf2"))()
+    end
+)
+
+--animal hospital
+animal:Button(
+    "Shadow Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://shadowhub.pro/api/shadow"))()
+    end
+)
+
+animal:Button(
+    "Auto Patient",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/b43cbe53de46c35d5dd24dbcc942a5efd3e1b303da904667d66a20cd863c4dfe/download"))()
+    end
+)
+
+animal:Button(
+    "INF Sanity + Auto Heal",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/ba130a8eb49c6d175ba56757d59d77a22ca96e58233df04667bdba14a9e1509a/download"))()
+    end
+)
+
+--dusty trip
+trip:Button(
+    "God Mode, INF Hunger, INF Stamina and more",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/xelorascripts/aDustyTrip/main/script.lua"))()
+    end
+)
+
+trip:Button(
+    "Erudite Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/ThacG/EruditeHub/main/A%20Dusty%20Trip/V3F"))()
+    end
+)
+
+trip:Button(
+    "Dusty Trip GUI V2",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/Aoruen/Roblox-Stuff/refs/heads/main/Dusty%20Trip%20Gui%20V2.lua'))()
+    end
+)
+
+--bloxfruits
+fruits:Button(
+    "Tosan Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/2desp/TosanStudios/refs/heads/main/MAIN"))()
+    end
+)
+
+fruits:Button(
+    "Axonic Keyless",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Kenniel123/BloxFruits/refs/heads/main/BloxFruits"))()
+    end
+)
+
+fruits:Button(
+    "Speed Hub X - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+    end
+)
+
+fruits:Button(
+    "HoHo Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/acsu123/HOHO_H/main/Loading_UI"))()
+    end
+)
+
+--bloxstrike
+strike:Button(
+    "Solaris Hub - Key System",
+    function()
+       loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/1511a68a4921b95df3a66c365213965431c213bc17b465eb51adc9a0ca990998/download"))()
+    end
+)
+
+strike:Button(
+    "Pinokio Hub - Key System",
+    function()
+       loadstring(game:HttpGet('https://raw.githubusercontent.com/gerka842-afk/bloxstrike-remake/refs/heads/main/bloxstrike'))()
+    end
+)
+
+strike:Button(
+    "Mur4Scripts V1",
+    function()
+        loadstring(game:HttpGet("https://gist.githubusercontent.com/Mur4exe/3630986af6e9f80098e13a5f8c682efb/raw/dce29546fd7aee6feefdf23fc20e4f2c01803864/Bloxstrikenew.lua"))()
+    end
+)
+
+strike:Button(
+    "Dropped Hub",
+    function()
+        script_key = "trial"
+
+loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/0ca63963fca1ce0bc139df290ba1b20d70417b9f8c60dfba0cb25f8c7b35850c.lua"))()
+    end
+)
+
+--bb4
+bones:Button(
+    "Infinite Money",
+    function()
+        local MONEY_TO_ADD = 10000000000000
+
+-- written by techhog
+-- if you enter a number too high, the game will insta ban you
+
+-- display a message notifying the user if they enter a number too high
+if MONEY_TO_ADD > 1e308 then
+    local msg = "TOO BIG; YOU WILL BE BANNED PERMANENTLY FROM THE GAME"
+    if Drawing then
+        local message = ""
+        local wordcount = 0
+        message = (msg:gsub("([%a;]+ [%a;]+ [%a;]+ [%a;]+ )", "%1\n"))
+
+        local square = Drawing.new("Square")
+        square.Position = Vector2.new(200, 300)
+        square.Size = Vector2.new(800, 200)
+        square.Filled = true
+        square.Color = Color3.new(1, 1, 1)
+        square.Visible = true
+
+        task.delay(5, square.Destroy, square)
+
+        local text = Drawing.new("Text")
+        text.Size = 60
+        text.Text = message
+        text.Position = square.Position
+        text.Visible = true
+
+        task.delay(5, text.Destroy, text)
+    else
+        local message = Instance.new("Message")
+        message.Parent = workspace
+        message.Text = msg
+        task.delay(5, message.Destroy, message)
+    end
+    error(msg)
+end
+
+-- get a list of all functions
+local function_list = {}
+for index, object in getgc(false) do
+    if type(object) ~= "function" then
+        continue
+    end
+    local func = object
+    if not islclosure(func) or isexecutorclosure(func) then
+        continue
+    end
+
+    function_list[index] = object
+end
+
+-- find the function that communicates to the server
+local INVOKE = nil
+for _, func in function_list do
+    local num_params, variadic = debug.info(func, "a")
+    if not variadic or num_params ~= 1 then
+        continue
+    end
+
+    if debug.info(func, 'n') ~= "Invoke" then
+        continue
+    end
+
+    INVOKE = func
+    break
+end
+assert(INVOKE, "failed to get invoke")
+
+-- find the function that updates money
+local UPDATE_MONEY = nil
+for _, func in function_list do
+    local num_params, variadic = debug.info(func, "a")
+    if variadic or num_params ~= 2 then
+        continue
+    end
+
+    if #getupvalues(func) ~= 1 then
+        continue
+    end
+
+    local upvalue = getupvalue(func, 1)
+    if type(upvalue) ~= "function" or upvalue ~= INVOKE then
+        continue
+    end
+
+    UPDATE_MONEY = func
+    break
+end
+assert(UPDATE_MONEY, "FAILED TO GET UPDATEMONEY")
+
+UPDATE_MONEY(MONEY_TO_ADD)
+    end
+)
+
+bones:Button(
+    "Autofarm",
+    function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/spf4rrwv"))()
+    end
+)
+
+bones:Button(
+    "Foggy Hub - Key System",
+    function()
+       loadstring(game:HttpGet("https://www.foggysoftworks.xyz/loader.lua"))()
+    end
+)
+
+--blade ball
+bladeball:Button(
+    "Moon Hub - Key System",
+    function()
+        script_key = ""
+
+loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/f584d91493861bc60b907a93cbe031219d1a77795fab2250dd6419529ab7ec34.lua"))()
+    end
+)
+
+bladeball:Button(
+    "Snowy Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/4ad6a2d2335968486879c1b1a2dcefc6937ea63c8acb88e703a1ec95a4a146ea/download"))()
+    end
+)
+
+bladeball:Button(
+    "sportsclub",
+    function()
+        loadstring(game:HttpGet("https://scripts.getv3.lol/sportsclub.luau"))()
+    end
+)
+
+--brookhaven
+brook:Button(
+    "Shadow Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://shadowhub.pro/api/shadow"))()
+    end
+)
+
+brook:Button(
+    "Admin Pabel - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/029cbdba2ea4c16079a90d8c681b0025cc10d68871ab81eebec7f8bcf3fe549a/download"))()
+    end
+)
+
+--doors
+doors:Button(
+    "SM Hub",
+    function()
+        getgenv().SCRIPT_KEY = "KEYLESS"
+
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/abd3cc54d2dc7de4a091fb19c8f4ea9e15e939e7ecc88b475e6956e8af94ad6f/download"))()
+    end
+)
+
+doors:Button(
+    "MSDOORS - Key System",
+    function()
+        loadstring(game:HttpGet("https://www.msdoors.xyz/script"))()
+    end
+)
+
+doors:Button(
+    "Axon Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/97c3f6db55a2cf72141537a85458e5a7.lua"))()
+    end
+)
+
+--driving empire
+drive:Button(
+    "Pinokio Hub - Key System",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/gerka842-afk/DrivingEmpire/refs/heads/main/DrivingEmpire.lua'))()
+    end
+)
+
+drive:Button(
+    "Axon Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/97c3f6db55a2cf72141537a85458e5a7.lua"))()
+    end
+)
+
+drive:Button(
+    "Wans Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Revoncyo/Driving-Empire-Script-WansHub/refs/heads/main/DrivingEmpire%20WansHub"))()
+    end
+)
+
+
+--dead rails
+rails:Button(
+    "Ringta Hub",
+    function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-RINGTA-DEAD-RAILS-202080"))()
+    end
+)
+
+rails:Button(
+    "Project X Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.kodamo.net/loader/fxbpontv5v9fy82ycrd9"))()
+    end
+)
+
+rails:Button(
+    "Feather Hub",
+    function()
+        loadstring(game:HttpGet("https://gistpad.com/raw/feather-23"))()
+    end
+)
+
+--da hood
+hood:Button(
+    "Silent Aim",
+    function()
+        getgenv().sneeky_silent_aim = true;
+getgenv().sneeky_fov_size = 300;
+getgenv().sneeky_wallcheck = true; -- Switch this to true if you don't want the silent aim to target people behind cover!
+loadstring(game:HttpGet("https://sneekysscripts.uk/Scripts/Universal_Da_Hood/main.luau"))();
+    end
+)
+
+hood:Button(
+    "Snowy Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/4ad6a2d2335968486879c1b1a2dcefc6937ea63c8acb88e703a1ec95a4a146ea/download"))()
+    end
+)
+
+--drainthelake
+lake:Button(
+    "Auto Scoop Farm",
+    function()
+        local Players = game:GetService("Players")
+local LocalPlayer = Players.LocalPlayer
+local Workspace = game:GetService("Workspace")
+local CollectionService = game:GetService("CollectionService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local Verdant = require(ReplicatedStorage:WaitForChild("Verdant"))
+local VerdantRemotes = require(Verdant.Remotes)
+
+local function GetHRP()
+    local char = LocalPlayer.Character
+    if char then
+        return char:FindFirstChild("HumanoidRootPart") or char:FindFirstChild("Torso")
+    end
+    return nil
+end
+
+local function GetNearestWater()
+    local hrp = GetHRP()
+    if not hrp then return nil end
+    local nearest, minDist = nil, math.huge
+    for _, part in pairs(CollectionService:GetTagged("Water")) do
+        if part:IsA("BasePart") then
+            local dist = (part.Position - hrp.Position).Magnitude
+            if dist < minDist then
+                minDist = dist
+                nearest = part
+            end
+        end
+    end
+    return nearest
+end
+
+-- Auto Scoop Loop
+task.spawn(function()
+    while true do
+        local water = GetNearestWater()
+        if water then
+            local hrp = GetHRP()
+            if hrp then
+                hrp.CFrame = CFrame.new(hrp.Position, Vector3.new(water.Position.X, hrp.Position.Y, water.Position.Z))
+            end
+            pcall(function()
+                VerdantRemotes:Fire("Bucket.Used")
+            end)
+        end
+        task.wait(0.05)
+    end
+end)
+    end
+)
+
+--evade
+evade:Button(
+    "Auto Evade, Auto Carry, Bunny Hop",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/c66dc06172ac41e3e0bd559267ebfcfd534c8329ed95def88226cf34c7362e7b/download"))()
+    end
+)
+
+evade:Button(
+    "Evade GUI - Key System",
+    function()
+        pcall(loadstring(game:HttpGet('https://raw.githubusercontent.com/zReal-King/Evade/main/Main.lua')))
+    end
+)
+
+--tsunamibrainrot
+escape:Button(
+    "Vinz Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://script.vinzhub.com/loader"))()
+    end
+)
+
+escape:Button(
+    "Iso Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/kF9CgbCv"))()
+    end
+)
+
+escape:Button(
+    "Panda Hub",
+    function()
+        loadstring(game:HttpGet("https://pastefy.app/0mfywaUm/raw"))()
+    end
+)
+
+escape:Button(
+    "HorusWare",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/horusovvch/tsunami-brainrot-/refs/heads/main/tsunami"))()
+    end
+)
+
+--flee the facility
+facility:Button(
+    "Vanilla Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/368408cbf891626cb30643e87b31a2b8.lua"))()
+    end
+)
+
+facility:Button(
+    "Simple",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/adrfl/Checkmate-/refs/heads/main/FTF%20%7C%20NEW'))()
+    end
+)
+
+facility:Button(
+    "Project Midas",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Midas93939/Project-Midas/refs/heads/main/Game.lua"))()
+    end
+)
+
+--forsaken
+forsaken:Button(
+    "Ratium Hub",
+    function()
+        loadstring(game:HttpGet("https://ultcloudprotectsyourcode.netlify.app/s/tmOsNueX"))()
+    end
+)
+
+forsaken:Button(
+    "Chill Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://github.com/hehelmao18-hue/Chill-hub/raw/refs/heads/main/obfuscated_script-1782819898130.lua.txt"))()
+    end
+)
+
+forsaken:Button(
+    "Forsaken Plus",
+    function()
+        drop:Clear()
+    end
+)
+
+--funkyfridaY
+funky:Button(
+    "LunarScriptz AutoPlayer",
+    function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/8MRLUxKZ", true))()
+    end
+)
+
+--fisch
+fisch:Button(
+    "Lunaris Hub - Key system",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/1d941d315f5df42799aaddc32975bc49021dd87e9c32c84c7ef37ac29330e0ae/download"))()
+    end
+)
+
+fisch:Button(
+    "Alchemy Hub V2 - Key System",
+    function()
+        loadstring(game:HttpGet('https://getalchemy.net/r'))()
+    end
+)
+
+fisch:Button(
+    "Speed Hub X - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+    end
+)
+
+fisch:Button(
+    "wings Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/GiftStein1/pepehook-loader/refs/heads/main/loader.lua"))()
+    end
+)
+
+--fish it
+fishit:Button(
+    "Frsxer Hub",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/XeFrostz/freetrash/refs/heads/main/Fishit!.lua'))()
+    end
+)
+
+fishit:Button(
+    "wings Hub - Key System",
+    function()
+        drop:Clear()
+    end
+)
+
+fishit:Button(
+    "Da7mu Hub",
+    function()
+        loadstring(game:HttpGet("https://api.junkie-development.de/api/v1/luascripts/public/f11dec38be134a051fe3de9538f83997b73cdf03d136c10262e62cfe97673ea6/download"))()
+    end
+)
+
+--gag
+gag:Button(
+    "Polluted Hub",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/22c850869e9e8c3cdc71aedbb632dac6.lua"))() 
+    end
+)
+
+gag:Button(
+    "030 Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/unrexl/Scripts/refs/heads/main/GrowAGarden-"))() 
+    end
+)
+
+gag:Button(
+    "Project Madara",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/IsThisMe01/Project-Madara/refs/heads/main/loader.lua'))();
+    end
+)
+
+
+--gag2
+gag2:Button(
+    "Novari Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/f1350f1598cc6af26ab0112d4e931293.lua"))()
+    end
+)
+
+gag2:Button(
+    "SP Hub",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/as6cd0/SP_Hub/refs/heads/main/Loader"))()
+    end
+)
+
+gag2:Button(
+    "Flow State - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/5946add9ab91f1e04cb005346a8b1968.lua"))()
+    end
+)
+
+--gakuran
+gakuran:Button(
+    "Auto Parry",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/030c18901831a9df3ddf3b8bce0bf9cb.lua"))()
+    end
+)
+
+gakuran:Button(
+    "Aurora Hub",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/1ea7ee11e2929d508fd3dd62a092213e7dc4c91056512ef32225f0a7c9057128/download"))()
+    end
+)
+
+--h
+--hide and seeke xtreme
+xtreme:Button(
+    "Gubbzly Hub V1",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/CorruptedClan/gubbzlyhubv1/refs/heads/main/script"))()
+    end
+)
+
+xtreme:Button(
+    "Telekill, Esp, Speed etc.",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Johndoe305/Hide-Seek/main/script.lua"))()
+    end
+)
+
+--haze seas
+haze:Button(
+    "mhee Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://mheehub-cdn.pages.dev/loader.luau"))()
+    end
+)
+
+haze:Button(
+    "Indra Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/2b7d97ed2525cef705b26f22d6964b87dd4b64a1bf533ac61d9edf6df14e8471/download"))()
+    end
+)
+
+haze:Button(
+    "NS Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/OhhMyGehlee/sh/refs/heads/main/a"))()
+    end
+)
+
+--k
+--king legacy
+king:Button(
+    "Ulises Hub",
+    function()
+        loadstring(game:HttpGet("https://pastefy.app/hdssLGmt/raw"))()
+    end
+)
+
+king:Button(
+    "RuaJad Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/dd4a91556ec7161e1f1bdf1045888e3d5f48bcc5c6794bb665354bc200f6de24/download"))()
+    end
+)
+
+king:Button(
+    "Fazium - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/ZaRdoOx/Fazium-files/main/Loader"))() 
+    end
+)
+
+
+--knife duels
+knife:Button(
+    "ScriptVerse - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/ac77a15b3fb0d10e76675a0a8ab51a6dbb964efc2efaea0c85a68a30db2c9cae/download"))()
+    end
+)
+
+knife:Button(
+    "Keyless Menu",
+    function()
+        -- Join the discord for updates!!! https://discord.gg/N7Fa87GtKe
+loadstring(game:HttpGet('https://raw.githubusercontent.com/imshrak/knifeduels/refs/heads/main/menu'))()
+    end
+)
+
+knife:Button(
+    "EZ DUELS",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/sigmarizzler11aa/okieduel/refs/heads/main/yes123"))()
+    end
+)
+
+--knife arena
+karena:Button(
+    "BloxVid Knife Arena V1 - Key System",
+    function()
+        loadstring(game:HttpGet("https://gist.githubusercontent.com/christazsx/96e317222dcc651c7bdbf8e90680e171/raw/8d529a6b56f809a04cb1da4114e8fbaecf7ffb0e/gistfile1.txt"))()
+    end
+)
+
+karena:Button(
+    "Fanta Menu - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/follishof/script/refs/heads/main/README.md"))()
+    end
+)
+
+karena:Button(
+    "rolo - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/rolo231/repscripts/refs/heads/main/knifearena"))()
+    end
+)
+
+
+--mm2
+mm2:Button(
+    "Nexus Hub",
+    function()
+        loadstring(game:HttpGet("https://codeberg.org/dev-str/Loader/raw/branch/main/mm2.loader"))()
+    end
+)
+
+mm2:Button(
+    "Admin Panel",
+    function()
+        loadstring(game:HttpGet(('https://raw.githubusercontent.com/MarsQQ/ScriptHubScripts/master/MM2%20Admin%20Panel'),true))()
+    end
+)
+
+mm2:Button(
+    "Titan Hub",
+    function()
+        loadstring(game:HttpGet("https://codeberg.org/dev-str/Loader/raw/branch/main/mm2.loader"))()
+    end
+)
+
+mm2:Button(
+    "MoonHub - Key System",
+    function()
+        script_key = ""
+
+loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/32ab1a271d12ea366a5ab68d3c20086dc0d34f3d6537026ee2e6070383bc4fcc.lua"))()
+    end
+)
+
+
+--mmduel
+mmduels:Button(
+    "Polo Hub",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/polo242c/mvs/main/mvs"))()
+    end
+)
+
+mmduels:Button(
+    "Velaware",
+    function()
+loadstring(game:HttpGet("https://api.velaware.xyz/mvsd"))()
+    end
+)
+
+mmduels:Button(
+    "Void.lua - Key System",
+    function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/VoidXZor/AuthLoader/refs/heads/main/VoidLoader", true))()
+    end
+)
+
+
+--muscle legends
+muscle:Button(
+    "AX Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/W4ttziez/Muscle-Legends/main/AX%20HUB.lua"))()
+    end
+)
+
+muscle:Button(
+    "Nibium - Key System",
+    function()
+        drop:Clear()
+    end
+)
+
+muscle:Button(
+    "Veloix Hub - Keyless?? kinda??",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/MontaserV5/Veloix-Hub/refs/heads/main/Loader.Lua'))()
+Key: VELOIXONTOP
+    end
+)
+
+muscle:Button(
+    "Key to Veloix: VELOIXONTOP | Tap to copy",
+    function()
+        setclipbaord("VELOIXONTOP")
+    end
+)
+
+muscle:Button(
+    "Volcano Hub X",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/VynnnnX/VolcanoHubX/refs/heads/main/Script-Loader"))()
+    end
+)
+
+muscle:Button(
+    "Criminal Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/mzxkz/Criminal/refs/heads/main/crime"))()
+    end
+)
+
+--naturaldisaster
+naturaldisaster:Button(
+    "Slime Hub Troll",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/joel01-dev/slim-hub/main/nds_troll_obf.lua"))()
+    end
+)
+
+naturaldisaster:Button(
+    "Velonex - Key System for sum reason",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/robloxvelonex/Roblox-Scripts/refs/heads/main/NaturalDisasterSurvival"))()
+    end
+)
+
+naturaldisaster:Button(
+    "Auto Fling",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/nlzzpro/rscripts/refs/heads/main/NaturalDisasterSurvival'))()
+    end
+)
+
+--notoriety
+notoriety:Button(
+    "OverHub - Key System",
+    function()
+        loadstring(game:HttpGet("https://overhub.dev/loader.lua"))()
+    end
+)
+
+notoriety:Button(
+    "CasualHub - Key System",
+    function()
+        getgenv().SCRIPT_KEY = "KEYLESS"
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/056bf72c3cd7af38ca292db583aaba9ecd12205d214716e14654ee7781bfee23/download"))()
+    end
+)
+
+notoriety:Button(
+    "FeatherHub",
+    function()
+        loadstring(game:HttpGet("https://gistpad.com/raw/feather-23"))()
+    end
+)
+
+notoriety:Button(
+    "Epsilon-11 - Key System",
+    function()
+        getgenv().SCRIPT_KEY = "b3ca71c1-f7cd-48ae-a047-788743a7654f"
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/6fddbda18f622560fa2906de3b63fdf63869f57cbaba3e958e668cb1a5be7ddd/download"))()
+    end
+)
+
+notoriety:Button(
+    "Forsaken - Key System",
+    function()
+        loadstring(game:HttpGet("https://gist.githubusercontent.com/f0rsakeN123/19d5b93b5e1d3f889fe4abddfbdb758b/raw/gistfile1.txt"))()
+    end
+)
+
+--bikeobby
+bikeobby:Button(
+    "LN Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/No6No6No7yt/Lumin-Hub/main/Obby_Bike.lua"))()
+    end
+)
+
+bikeobby:Button(
+    "LuckyWinner - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/MortyMo22/roblox-scripts/refs/heads/main/%5BW72%5D%20Obby%20But%20You%20are%20On%20a%20Bike.lua"))()
+    end
+)
+
+bikeobby:Button(
+    "Bacon Cheatz",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/BaconCheats/Scripts/refs/heads/main/PromptJoin.lua"))()
+    end
+)
+
+--piggy
+piggy:Button(
+    "Vortex.cc",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/7e76bb0d548ed36abe9d962c55500f2513a9c58d7c77019cedec7e587142e087/download"))()
+    end
+)
+
+piggy:Button(
+    "Veno Hub",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/mamafoni281/Veno-Hub-Piggy-V4.1/refs/heads/main/piggy%20obf%20(5).txt"))()
+    end
+)
+
+piggy:Button(
+    "h9izextp",
+    function()
+        loadstring(game:HttpGet("https://abre.ai/piggy-h9izextp"))()
+    end
+)
+
+--petsim99
+petsim99:Button(
+    "AetherHub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/2529a5f9dfddd5523ca4e22f21cceffa.lua"))()
+    end
+)
+
+petsim99:Button(
+    "SFG Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://gist.githubusercontent.com/ScriptsForDays/3cecbb45a61de41a748e2e23e0216b45/raw/25ecb40787d6058136217f0034c342763c50effa/obf%2520ps99%2520script"))()
+    end
+)
+
+petsim99:Button(
+    "ZapHub - Key System",
+    function()
+        loadstring(game:HttpGet('https://zaphub.xyz/Exec'))()
+    end
+)
+
+--phantom
+phantom:Button(
+    "Archon.win - Key System",
+    function()
+        -- Archon Free Version (Phantom forces) - Developed by legacy / @undetectedhaxxer
+-- To get the key join our discord server. - https://discord.gg/ysWNQQaZkc
+-- To get the key join our discord server. - https://discord.gg/ysWNQQaZkc
+
+-- Script below:
+local source = [=[
+script_key=""; -- key goes here in the paranthesis 
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/88b75e743f1b60df0065ac31984a3691.lua"))()()
+]=]
+
+    local env = string.lower(identifyexecutor())
+    if string.find(env, "zenith") then
+        for _, actor in getactorthreads() do
+            run_on_thread(actor, [[
+                if not getrenv().shared.require then return end
+            ]] .. source)
+        end
+    elseif string.find(env, "potassium") then
+        run_on_thread(getactorthreads()[1], source)
+    end
+    end
+)
+
+phantom:Button(
+    "ctrl - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/thefakedwc/mutliloaderhaks/refs/heads/main/PhantomForces.lua"))()
+    end
+)
+
+--plantsbrainrots
+plantsbrainrots:Button(
+    "Haze.wtf",
+    function()
+        loadstring(game:HttpGet("https://haze.wtf/api/script"))()
+    end
+)
+
+plantsbrainrots:Button(
+    "IndraHub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/2b7d97ed2525cef705b26f22d6964b87dd4b64a1bf533ac61d9edf6df14e8471/download"))()
+    end
+)
+
+plantsbrainrots:Button(
+    "Souls Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/SPQT6v5J"))()
+    end
+)
+
+--prisonlife
+prisonlife:Button(
+    "sportsclub",
+    function()
+        loadstring(game:HttpGet("https://scripts.getv3.lol/sportsclub.luau"))()
+    end
+)
+
+prisonlife:Button(
+    "BlankHub",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/idkazul/b/main/script.lua"))()
+    end
+)
+
+prisonlife:Button(
+    "BSMT",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/justsunzer/BSMTHub-bySunzer/refs/heads/main/prison-life/mainscript.lua"))()
+-- https://t.me/sunzrblx
+    end
+)
+
+--rivals
+rivals:Button(
+    "Ziaa Hub v6 - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/e55a46e77254fabc4dfc803d81838a5fb50382fe59a8eb35d9be144a5dc62d25/download"))()
+    end
+)
+
+rivals:Button(
+    "Survive Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/10cxm/loader/refs/heads/main/src"))()
+    end
+)
+
+rivals:Button(
+    "Ronin Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://getronin.xyz/loader.lua"))()
+    end
+)
+
+rivals:Button(
+    "Lunaris Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/cfda26d328e040be36fe4d7a94035e4c185bd0bea4339112065b20f5062faa35/download"))()
+    end
+)
+
+--rainbow
+rainbow:Button(
+    "NovaAxis Hub",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/CreatorNovaAxis/Scripts/refs/heads/main/Main.lua'))()
+    end
+)
+
+rainbow:Button(
+    "Loody's GUI - Key System",
+    function()
+        loadstring(game:HttpGet("https://bit.ly/3cWNFwd"))()
+    end
+)
+
+--stealbrainrot
+stealbrainrot:Button(
+    "Ajjans - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/e8c2b7bdfd494b913839f58581a203f9.lua"))()
+    end
+)
+
+stealbrainrot:Button(
+    "Snowy hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/4ad6a2d2335968486879c1b1a2dcefc6937ea63c8acb88e703a1ec95a4a146ea/download"))()
+    end
+)
+
+stealbrainrot:Button(
+    "IndraHub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/2b7d97ed2525cef705b26f22d6964b87dd4b64a1bf533ac61d9edf6df14e8471/download"))()
+    end
+)
+
+stealbrainrot:Button(
+    "KawatanHub",
+    function()
+        loadstring(game:HttpGet("https://codeberg.org/hubs/sab/raw/branch/main/palkuhub"))()
+    end
+)
+
+--shindo
+shindo:Button(
+    "Expensive hub",
+    function()
+        getgenv().Intro = false -- UI Intro
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/22610179dddca088d4b716baa0f413a1.lua"))()
+    end
+)
+
+--slap battles
+slapbattles:Button(
+    "NxghtWare - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/nxghtCry0/nxghtware/refs/heads/main/loader.lua",true))()
+-- dsc.gg/nxghtware
+    end
+)
+
+slapbattles:Button(
+    "Chillhub - Key System",
+    function()
+        loadstring(game:HttpGet("https://github.com/hehelmao18-hue/Chill-hub/raw/refs/heads/main/obfuscated_script-1782819898130.lua.txt"))()
+    end
+)
+
+drslapbattlesops:Button(
+    "AWE Hub",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/screptmaster/awe-hub/main/slap-royale.lua'))()
+    end
+)
+
+--survivekiller
+survivekiller:Button(
+    "Aero Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/86b678525ebc850ba62a55acd2e92ceddc86cb15dee91b28a2d916854f1b4865/download"))()
+    end
+)
+
+survivekiller:Button(
+    "Valence",
+    function()
+        loadstring(game:HttpGet'https://script.valencea.xyz')()
+    end
+)
+
+--toh
+toh:Button(
+    "MoonHub - Key System",
+    function()
+        script_key = ""
+
+loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/5c8f71816f79592c88977d0937a1f0874a9cde80a63d267ef305547d969d80e3.lua"))()
+    end
+)
+
+toh:Button(
+    "WetHub",
+    function()
+        --The Script Is Free, So Please Support Us Via Joining Our Discord
+--For Any Issues you can also let us know Via our Discord.
+--The Invite Link Can Be Found In the Credits Tab In The Script
+
+loadstring(game:HttpGet("https://wethub.uk/Script"))()
+    end
+)
+
+toh:Button(
+    "Revenge Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Revenge-Hub-Roblox/Scripts/refs/heads/main/Loader.lua"))()
+    end
+)
+
+--tsb
+tsb:Button(
+    "Auto Block",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Cyborg883/CombatGUI/refs/heads/main/TSBCombatGUI"))()
+    end
+)
+
+tsb:Button(
+    "Axon hub - Key System",
+    function()
+        getgenv().Provider = "rscript"
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/97c3f6db55a2cf72141537a85458e5a7.lua"))()
+    end
+)
+
+tsb:Button(
+    "Mur4Scripts",
+    function()
+        loadstring(game:HttpGet("https://gist.githubusercontent.com/Mur4exe/8e5526e90b4df03bcedb38ce69dd7509/raw/0c8c0b699a649345a23feae7f3648b37e9096837/The%2520Strongest%2520BattlegroundsV2.7.lua"))()
+    end
+)
+
+tsb:Button(
+    "D3D hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Noro-ded/TSBMain/refs/heads/main/MAIND3DHUB!", true))()
+    end
+)
+
+--ttd
+ttd:Button(
+    "ChillHub - Key System",
+    function()
+        loadstring(game:HttpGet("https://pastefy.app/yKWYhpup/raw"))()
+    end
+)
+
+ttd:Button(
+    "ScriptWare - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/scriptware-cc/scripts/refs/heads/main/universal.luau"))()
+    end
+)
+
+--tds
+tds:Button(
+    "Fractured Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/f03a4b5f7f83de69bd5d1a34bc193eab.lua"))()
+    end
+)
+
+tds:Button(
+    "Kronos - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Nanana291/Kronos/refs/heads/main/Loader.lua"))()
+    end
+)
+
+tds:Button(
+    "Space Hub",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Space-RB/Script/refs/heads/main/loader.lua"))()
+    end
+)
+
+--volley
+volley:Button(
+    "AetherHub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/2529a5f9dfddd5523ca4e22f21cceffa.lua"))()
+    end
+)
+
+volley:Button(
+    "Mev Hub ",
+    function()
+        --[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+loadstring(game:HttpGet("https://pastebin.com/raw/4M9wBdhc"))();
+    end
+)
+
+--vehicle
+vehicle:Button(
+    "ScriptWare - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/scriptware-cc/scripts/refs/heads/main/universal.luau"))()
+    end
+)
+
+vehicle:Button(
+    "ChillHub - Key System",
+    function()
+        loadstring(game:HttpGet("https://pastefy.app/yKWYhpup/raw"))()
+    end
+)
+
+vehicle:Button(
+    "VYLERA hub ",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/vylerascripts/vylera-scripts/main/vyleravehiclelegends.lua"))()
+    end
+)
+
+--workatpizza
+drops:Button(
+    "Specter X - Key System",
+    function()
+        --[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/6ff89f9b94645b039dfee6a32ce4ca32dc91025ddf2b33d69099dca1803bd251/download"))()
+    end
+)
+
+drops:Button(
+    "RobloxEditorScript",
+    function()
+        --[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+loadstring(game:HttpGet("https://raw.githubusercontent.com/juve3722-jpg/RobloxEditor/refs/heads/main/RobloxEditor.lua"))()
+    end
+)
+
+--bloxburg
+bloxburg:Button(
+    "wawaHub - key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/b8f4b2c71b40222a2bc3f1ce58d68a81326358caff38d25beab9b241f413c3c5/download"))()
+
+-- / GET KEY https://discord.gg/wawahub
+    end
+)
+
+bloxburg:Button(
+    "Delivery hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://gist.githubusercontent.com/Keeper13579/5dd707b3cdc2946daafbc5351fdbc364/raw/82984330f580c1ea6c6edbf5a1cbb1f5e2720d92/gistfile1.txt"))()
+
+
+--WARNING! If using Velocity executor please save key here because velocity executor does not support auto login in key system.-- 
+
+--KEY = "put key here and save script"--
+
+--Script works best with auto clicker due to afk detection system, you can get one here: https://apps.microsoft.com/detail/9ndjq0j8ksdz?hl=en-US&gl=US
+    end
+)
+
+bloxburg:Button(
+    "ZXC Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/4b11c259bd6c83ee90ee87880e7cc7a7d3ed4f0f3845cd150bea27d6b8bde6cc/download"))()
+    end
+)
+
+--yba
+yba:Button(
+    "SPHYX Hub - Key System",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/NEWBUTIF/Universal-Script-Hub/refs/heads/main/SYPHIX.lua"))()
+    end
+)
+
+yba:Button(
+    "Solara Hub - Key System",
+    function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/samuraa1/Solara-Hub/refs/heads/main/SH.lua'))()
+    end
+)
