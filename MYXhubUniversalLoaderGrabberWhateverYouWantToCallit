@@ -1289,7 +1289,7 @@ slapbattles:Button(
     end
 )
 
-drslapbattlesops:Button(
+slapbattles:Button(
     "AWE Hub",
     function()
         loadstring(game:HttpGet('https://raw.githubusercontent.com/screptmaster/awe-hub/main/slap-royale.lua'))()
