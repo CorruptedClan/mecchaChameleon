@@ -962,7 +962,6 @@ muscle:Button(
     "Veloix Hub - Keyless?? kinda??",
     function()
         loadstring(game:HttpGet('https://raw.githubusercontent.com/MontaserV5/Veloix-Hub/refs/heads/main/Loader.Lua'))()
-Key: VELOIXONTOP
     end
 )
 
