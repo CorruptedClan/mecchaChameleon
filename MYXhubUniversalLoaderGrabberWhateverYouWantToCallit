@@ -678,6 +678,13 @@ fisch:Button(
 )
 
 fisch:Button(
+    "Meng Hub",
+    function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/GrexXMeng/Mengs/refs/heads/main/library"))()
+    end
+)
+
+fisch:Button(
     "Alchemy Hub V2 - Key System",
     function()
         loadstring(game:HttpGet('https://getalchemy.net/r'))()
