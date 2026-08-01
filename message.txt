@@ -1,0 +1,65 @@
+local phem1 = getactors()[1]
+
+run_on_actor(phem1, [=[
+    repeat task.wait() until game:IsLoaded()
+    task.wait(1)
+
+    local phem2 = game:GetService("Players")
+    local phem5 = game:GetService("UserInputService")
+    local phem3 = phem2.LocalPlayer
+    local phem4 = workspace.CurrentCamera
+    local phem6 = {shoot = nil}
+
+    local function phem12()
+        local phem13, phem14 = nil, math.huge
+        for phem15, phem16 in next, phem2:GetPlayers() do
+            if phem16 == phem3 or not phem16.Character then continue end
+            local phem17 = phem16.Character:FindFirstChild("HumanoidRootPart")
+            if not phem17 then continue end
+            local phem18, phem19 = phem4:WorldToScreenPoint(phem17.Position)
+            if not phem19 then continue end
+            local phem20 = (Vector2.new(phem18.X, phem18.Y) - phem5:GetMouseLocation()).Magnitude
+            if phem20 < phem14 then
+                phem14 = phem20
+                phem13 = phem16
+            end
+        end
+        return phem13
+    end
+
+    do
+        for phem7, phem8 in next, getgc() do
+            if typeof(phem8) == "function" and islclosure(phem8) then
+                if #getupvalues(phem8) == 29 then
+                    local phem9 = getupvalue(phem8, 13)
+                    if typeof(phem9) == "table" then
+                        for phem10, phem11 in next, phem9 do
+                            if typeof(phem11) == "function" and #getconstants(phem11) ~= 76 and #debug.info(phem11, "n") == 10 then 
+                                phem6.shoot = phem11
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    if phem6.shoot then
+        local phem21
+        phem21 = hookfunction(phem6.shoot, newcclosure(function(...)
+            local phem22 = {phem21(...)}
+            local phem23 = phem12()
+            if phem23 and phem23.Character then
+                local phem24 = phem23.Character:FindFirstChild("Head")
+                if phem24 then
+                    phem22[1] = phem24
+                    phem22[2] = phem24.Position
+                end
+            end
+            return unpack(phem22)
+        end))
+        warn("Phem Active 😀.")
+    else
+        warn("Phem no Work 😢.")
+    end
+]=])
