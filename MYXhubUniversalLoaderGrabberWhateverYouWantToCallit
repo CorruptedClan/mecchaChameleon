@@ -926,6 +926,13 @@ loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/32ab1a271d12ea
     end
 )
 
+mm2:Button(
+     "Zenx Hub",
+     function()
+         loadstring(game:HttpGet("https://cdn.cdnpastebin.com/api/paste/NGMgZ_hr/raw"))()
+    end
+)
+
 
 --mmduel
 mmduels:Button(
